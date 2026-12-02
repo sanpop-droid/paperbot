@@ -2,8 +2,71 @@
  "evaluated": {
   "scan-prevclose-both-M30-K4-th4.0-k1.65-R3.1-G-1..+1": "2026-11-12",
   "scan-prevclose-both-M45-K4-th4.7-k1.65-R2.2-G-0..+1": "2026-11-12",
-  "scan-prevclose-short-M30-K3-th4.7-k1.28-R0.8-G-6..+1": "2026-11-12"
+  "scan-prevclose-short-M30-K3-th4.7-k1.28-R0.8-G-6..+1": "2026-12-01",
+  "scan-open-both-M120-K1-th3.6-k1.02-R2.4-G+4..+9": "2026-12-01",
+  "scan-open-both-M120-K2-th4.2-k1.02-R2.2-G+4..+9": "2026-12-01"
  },
- "trades": [],
+ "trades": [
+  {
+   "id": "scan-open-both-M120-K1-th3.6-k1.02-R2.4-G+4..+9",
+   "sym": "COHR",
+   "dir": 1,
+   "d": "2026-11-30",
+   "entry": 242.8864,
+   "exit": 240.5896,
+   "how": "time",
+   "R": -0.4448
+  },
+  {
+   "id": "scan-open-both-M120-K1-th3.6-k1.02-R2.4-G+4..+9",
+   "sym": "NBIS",
+   "dir": 1,
+   "d": "2026-12-01",
+   "entry": 105.993,
+   "exit": 104.7776,
+   "how": "time",
+   "R": -0.4132
+  },
+  {
+   "id": "scan-open-both-M120-K2-th4.2-k1.02-R2.2-G+4..+9",
+   "sym": "COHR",
+   "dir": 1,
+   "d": "2026-11-30",
+   "entry": 242.8864,
+   "exit": 240.5896,
+   "how": "time",
+   "R": -0.4448
+  },
+  {
+   "id": "scan-open-both-M120-K2-th4.2-k1.02-R2.2-G+4..+9",
+   "sym": "NET",
+   "dir": 1,
+   "d": "2026-11-30",
+   "entry": 323.7118,
+   "exit": 329.1054,
+   "how": "time",
+   "R": 0.918
+  },
+  {
+   "id": "scan-open-both-M120-K2-th4.2-k1.02-R2.2-G+4..+9",
+   "sym": "NBIS",
+   "dir": 1,
+   "d": "2026-12-01",
+   "entry": 105.993,
+   "exit": 104.7776,
+   "how": "time",
+   "R": -0.4132
+  },
+  {
+   "id": "scan-open-both-M120-K2-th4.2-k1.02-R2.2-G+4..+9",
+   "sym": "BE",
+   "dir": 1,
+   "d": "2026-12-01",
+   "entry": 223.8969,
+   "exit": 231.3543,
+   "how": "time",
+   "R": 1.2463
+  }
+ ],
  "champion": "scan-prevclose-short-M30-K3-th4.7-k1.28-R0.8-G-6..+1"
 }

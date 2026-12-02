@@ -1,6 +1,8 @@
 {
  "open": {},
- "scanned": {},
+ "scanned": {
+  "2026-12-02": []
+ },
  "scan_log": {
   "2026-11-12": {
    "status": "scanned",
@@ -15,6 +17,13 @@
    "n": 200,
    "picks": 3,
    "gap_med_pct": 0.26
+  },
+  "2026-12-02": {
+   "status": "scanned",
+   "m": 62,
+   "n": 199,
+   "picks": 0,
+   "gap_med_pct": -0.07
   }
  }
 }
