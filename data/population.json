@@ -1063,13 +1063,13 @@
    "desc": "ซื้อเมื่อราคาปิดต่ำกว่าเส้นกลาง 37 วันลงไป 2.1 SD (Bollinger · คาดว่าจะเด้งกลับ) · stop 0.9 ATR · target 3.9R · ถือไม่เกิน 9 วัน",
    "passed_holdout": true,
    "forward": {
-    "n": 2,
-    "avgR": -1.0203284351057862,
-    "sd": 0.007140569380355418,
-    "win": 0.0,
-    "tstat": -2.8859246220030386,
-    "sumR": -2.0406568702115724,
-    "avgRet": -0.025991672019319678
+    "n": 3,
+    "avgR": 0.09560949340537461,
+    "sd": 1.9328677851148746,
+    "win": 0.3333333333333333,
+    "tstat": 0.08567606203555632,
+    "sumR": 0.28682848021612384,
+    "avgRet": -0.003474865244329458
    }
   },
   {
@@ -1375,6 +1375,56 @@
    }
   },
   {
+   "id": "bollinger-b37-2.1sd-k0.9-R3.8-H10",
+   "g": {
+    "type": "bollinger",
+    "n": 42,
+    "fast": 30,
+    "slow": 136,
+    "rsi_th": 21.24,
+    "k_stop": 0.92,
+    "R": 3.76,
+    "H": 10,
+    "bb_n": 37,
+    "bb_k": 2.1,
+    "roc_n": 60,
+    "roc_th": 0.12,
+    "nr": 5,
+    "regime": 0
+   },
+   "born": "2027-01-02",
+   "train": {
+    "n": 40,
+    "avgR": 0.9734641939091165,
+    "sd": 2.28379521996464,
+    "win": 0.5,
+    "tstat": 2.6958319611688135,
+    "sumR": 38.93856775636466,
+    "avgRet": 0.0349151766384404,
+    "consistency": 1.0
+   },
+   "holdout": {
+    "n": 23,
+    "avgR": 0.5718868143028507,
+    "sd": 2.43749938102591,
+    "win": 0.43478260869565216,
+    "tstat": 1.125199388008109,
+    "sumR": 13.153396728965566,
+    "avgRet": 0.018536203607544516,
+    "stability": 1.0
+   },
+   "desc": "ซื้อเมื่อราคาปิดต่ำกว่าเส้นกลาง 37 วันลงไป 2.1 SD (Bollinger · คาดว่าจะเด้งกลับ) · stop 0.9 ATR · target 3.8R · ถือไม่เกิน 10 วัน",
+   "passed_holdout": true,
+   "forward": {
+    "n": 0,
+    "avgR": 0.0,
+    "win": 0.0,
+    "tstat": 0.0,
+    "sumR": 0.0,
+    "avgRet": 0.0
+   }
+  },
+  {
    "id": "bollinger-b38-2.1sd-k0.9-R3.9-H9",
    "g": {
     "type": "bollinger",
@@ -1416,13 +1466,13 @@
    "desc": "ซื้อเมื่อราคาปิดต่ำกว่าเส้นกลาง 38 วันลงไป 2.1 SD (Bollinger · คาดว่าจะเด้งกลับ) · stop 0.9 ATR · target 3.9R · ถือไม่เกิน 9 วัน",
    "passed_holdout": true,
    "forward": {
-    "n": 2,
-    "avgR": -1.0203284351057862,
-    "sd": 0.007140569380355418,
-    "win": 0.0,
-    "tstat": -2.8859246220030386,
-    "sumR": -2.0406568702115724,
-    "avgRet": -0.025991672019319678
+    "n": 3,
+    "avgR": 0.09560949340537461,
+    "sd": 1.9328677851148746,
+    "win": 0.3333333333333333,
+    "tstat": 0.08567606203555632,
+    "sumR": 0.28682848021612384,
+    "avgRet": -0.003474865244329458
    }
   },
   {
@@ -1466,57 +1516,6 @@
     "tstat": -2.01387426849671,
     "sumR": -1.006937134248355,
     "avgRet": -0.06769658181649629
-   }
-  },
-  {
-   "id": "pullback-s49-rsi35-k3.0-R1.2-H20",
-   "g": {
-    "type": "pullback",
-    "n": 21,
-    "fast": 30,
-    "slow": 49,
-    "rsi_th": 35,
-    "k_stop": 2.96,
-    "R": 1.2,
-    "H": 20,
-    "bb_n": 14,
-    "bb_k": 1.72,
-    "roc_n": 17,
-    "roc_th": 0.0,
-    "nr": 9,
-    "regime": 0
-   },
-   "born": "2026-11-14",
-   "train": {
-    "n": 66,
-    "avgR": 0.37691502588484116,
-    "sd": 1.0114336439577791,
-    "win": 0.6666666666666666,
-    "tstat": 3.027457276970538,
-    "sumR": 24.876391708399517,
-    "avgRet": 0.025097281870252584,
-    "consistency": 1.0
-   },
-   "holdout": {
-    "n": 29,
-    "avgR": 0.1763901540055968,
-    "sd": 0.9465092069996062,
-    "win": 0.5862068965517241,
-    "tstat": 1.0035719068038291,
-    "sumR": 5.115314466162307,
-    "avgRet": 0.013526958689633285,
-    "stability": 1.0
-   },
-   "desc": "ซื้อเมื่อราคาอยู่เหนือ SMA49 แต่ RSI(2) ย่อลงต่ำกว่า 35 · stop 3.0 ATR · target 1.2R · ถือไม่เกิน 20 วัน",
-   "passed_holdout": true,
-   "forward": {
-    "n": 1,
-    "avgR": -0.9477646834224072,
-    "sd": 0,
-    "win": 0.0,
-    "tstat": -1.8955293668448143,
-    "sumR": -0.9477646834224072,
-    "avgRet": -0.07532357450217986
    }
   }
  ],
@@ -10886,7 +10885,796 @@
     "nr-nr9-k2.0-R3.1-H18-rg36"
    ],
    "decision": "คงแชมป์เดิม"
+  },
+  {
+   "date": "2027-01-02",
+   "split": "2026-02-09",
+   "tested": 1470,
+   "tested_total": 18792,
+   "luck_t": 4.44,
+   "bh_holdout": 0.0508,
+   "gens": [
+    {
+     "island": "breakout",
+     "gen": 1,
+     "is_t": 2.22,
+     "is_avgR": 0.49,
+     "ho_t": -0.58,
+     "ho_avgR": -0.183,
+     "id": "breakout-n23-k1.6-R3.3-H18"
+    },
+    {
+     "island": "breakout",
+     "gen": 2,
+     "is_t": 2.81,
+     "is_avgR": 0.611,
+     "ho_t": -0.63,
+     "ho_avgR": -0.188,
+     "id": "breakout-n27-k1.8-R2.9-H18"
+    },
+    {
+     "island": "breakout",
+     "gen": 3,
+     "is_t": 2.81,
+     "is_avgR": 0.611,
+     "ho_t": -0.63,
+     "ho_avgR": -0.188,
+     "id": "breakout-n27-k1.8-R2.9-H18"
+    },
+    {
+     "island": "breakout",
+     "gen": 4,
+     "is_t": 2.81,
+     "is_avgR": 0.611,
+     "ho_t": -0.63,
+     "ho_avgR": -0.188,
+     "id": "breakout-n27-k1.8-R2.9-H18"
+    },
+    {
+     "island": "breakout",
+     "gen": 5,
+     "is_t": 2.81,
+     "is_avgR": 0.611,
+     "ho_t": -0.63,
+     "ho_avgR": -0.188,
+     "id": "breakout-n27-k1.8-R2.9-H18"
+    },
+    {
+     "island": "breakout",
+     "gen": 6,
+     "is_t": 2.81,
+     "is_avgR": 0.611,
+     "ho_t": -0.63,
+     "ho_avgR": -0.188,
+     "id": "breakout-n27-k1.8-R2.9-H18"
+    },
+    {
+     "island": "breakout",
+     "gen": 7,
+     "is_t": 2.81,
+     "is_avgR": 0.611,
+     "ho_t": -0.63,
+     "ho_avgR": -0.188,
+     "id": "breakout-n27-k1.8-R2.9-H18"
+    },
+    {
+     "island": "breakout",
+     "gen": 8,
+     "is_t": 2.83,
+     "is_avgR": 0.618,
+     "ho_t": -0.63,
+     "ho_avgR": -0.188,
+     "id": "breakout-n27-k1.8-R3.0-H18"
+    },
+    {
+     "island": "breakout",
+     "gen": 9,
+     "is_t": 2.83,
+     "is_avgR": 0.618,
+     "ho_t": -0.63,
+     "ho_avgR": -0.188,
+     "id": "breakout-n27-k1.8-R3.0-H18"
+    },
+    {
+     "island": "breakout",
+     "gen": 10,
+     "is_t": 2.83,
+     "is_avgR": 0.618,
+     "ho_t": -0.63,
+     "ho_avgR": -0.188,
+     "id": "breakout-n27-k1.8-R3.0-H18"
+    },
+    {
+     "island": "breakout",
+     "gen": 11,
+     "is_t": 2.83,
+     "is_avgR": 0.618,
+     "ho_t": -0.63,
+     "ho_avgR": -0.188,
+     "id": "breakout-n27-k1.8-R3.0-H18"
+    },
+    {
+     "island": "breakout",
+     "gen": 12,
+     "is_t": 2.85,
+     "is_avgR": 0.662,
+     "ho_t": -0.63,
+     "ho_avgR": -0.188,
+     "id": "breakout-n27-k1.8-R3.2-H18"
+    },
+    {
+     "island": "pullback",
+     "gen": 1,
+     "is_t": 4.6,
+     "is_avgR": 0.516,
+     "ho_t": 1.11,
+     "ho_avgR": 0.23,
+     "id": "pullback-s86-rsi34-k3.0-R1.1-H18-rg30"
+    },
+    {
+     "island": "pullback",
+     "gen": 2,
+     "is_t": 4.6,
+     "is_avgR": 0.516,
+     "ho_t": 1.11,
+     "ho_avgR": 0.23,
+     "id": "pullback-s86-rsi34-k3.0-R1.1-H18-rg30"
+    },
+    {
+     "island": "pullback",
+     "gen": 3,
+     "is_t": 4.62,
+     "is_avgR": 0.54,
+     "ho_t": 0.56,
+     "ho_avgR": 0.109,
+     "id": "pullback-s56-rsi34-k3.0-R1.1-H18-rg30"
+    },
+    {
+     "island": "pullback",
+     "gen": 4,
+     "is_t": 4.62,
+     "is_avgR": 0.54,
+     "ho_t": 0.56,
+     "ho_avgR": 0.109,
+     "id": "pullback-s56-rsi34-k3.0-R1.1-H18-rg30"
+    },
+    {
+     "island": "pullback",
+     "gen": 5,
+     "is_t": 4.62,
+     "is_avgR": 0.54,
+     "ho_t": 0.56,
+     "ho_avgR": 0.109,
+     "id": "pullback-s56-rsi34-k3.0-R1.1-H18-rg30"
+    },
+    {
+     "island": "pullback",
+     "gen": 6,
+     "is_t": 4.62,
+     "is_avgR": 0.54,
+     "ho_t": 0.56,
+     "ho_avgR": 0.109,
+     "id": "pullback-s56-rsi34-k3.0-R1.1-H18-rg30"
+    },
+    {
+     "island": "pullback",
+     "gen": 7,
+     "is_t": 4.62,
+     "is_avgR": 0.54,
+     "ho_t": 0.56,
+     "ho_avgR": 0.109,
+     "id": "pullback-s56-rsi34-k3.0-R1.1-H18-rg30"
+    },
+    {
+     "island": "pullback",
+     "gen": 8,
+     "is_t": 4.62,
+     "is_avgR": 0.54,
+     "ho_t": 0.56,
+     "ho_avgR": 0.109,
+     "id": "pullback-s56-rsi34-k3.0-R1.1-H18-rg30"
+    },
+    {
+     "island": "pullback",
+     "gen": 9,
+     "is_t": 4.62,
+     "is_avgR": 0.54,
+     "ho_t": 0.56,
+     "ho_avgR": 0.109,
+     "id": "pullback-s56-rsi34-k3.0-R1.1-H18-rg30"
+    },
+    {
+     "island": "pullback",
+     "gen": 10,
+     "is_t": 4.69,
+     "is_avgR": 0.552,
+     "ho_t": 0.47,
+     "ho_avgR": 0.091,
+     "id": "pullback-s56-rsi33-k3.0-R1.1-H19-rg30"
+    },
+    {
+     "island": "pullback",
+     "gen": 11,
+     "is_t": 4.69,
+     "is_avgR": 0.552,
+     "ho_t": 0.47,
+     "ho_avgR": 0.091,
+     "id": "pullback-s56-rsi33-k3.0-R1.1-H19-rg30"
+    },
+    {
+     "island": "pullback",
+     "gen": 12,
+     "is_t": 4.69,
+     "is_avgR": 0.552,
+     "ho_t": 0.47,
+     "ho_avgR": 0.091,
+     "id": "pullback-s56-rsi33-k3.0-R1.1-H19-rg30"
+    },
+    {
+     "island": "trend",
+     "gen": 1,
+     "is_t": 7.71,
+     "is_avgR": 1.336,
+     "ho_t": 1.58,
+     "ho_avgR": 0.611,
+     "id": "trend-f27-s47-k2.4-R1.4-H20-rg57"
+    },
+    {
+     "island": "trend",
+     "gen": 2,
+     "is_t": 7.71,
+     "is_avgR": 1.336,
+     "ho_t": 1.58,
+     "ho_avgR": 0.611,
+     "id": "trend-f27-s47-k2.4-R1.4-H20-rg57"
+    },
+    {
+     "island": "trend",
+     "gen": 3,
+     "is_t": 7.71,
+     "is_avgR": 1.336,
+     "ho_t": 1.58,
+     "ho_avgR": 0.611,
+     "id": "trend-f27-s47-k2.4-R1.4-H20-rg57"
+    },
+    {
+     "island": "trend",
+     "gen": 4,
+     "is_t": 7.88,
+     "is_avgR": 1.428,
+     "ho_t": 1.6,
+     "ho_avgR": 0.662,
+     "id": "trend-f27-s47-k2.2-R1.4-H20-rg57"
+    },
+    {
+     "island": "trend",
+     "gen": 5,
+     "is_t": 7.88,
+     "is_avgR": 1.428,
+     "ho_t": 1.6,
+     "ho_avgR": 0.662,
+     "id": "trend-f27-s47-k2.2-R1.4-H20-rg57"
+    },
+    {
+     "island": "trend",
+     "gen": 6,
+     "is_t": 7.88,
+     "is_avgR": 1.428,
+     "ho_t": 1.6,
+     "ho_avgR": 0.662,
+     "id": "trend-f27-s47-k2.2-R1.4-H20-rg57"
+    },
+    {
+     "island": "trend",
+     "gen": 7,
+     "is_t": 7.88,
+     "is_avgR": 1.428,
+     "ho_t": 1.6,
+     "ho_avgR": 0.662,
+     "id": "trend-f27-s47-k2.2-R1.4-H20-rg57"
+    },
+    {
+     "island": "trend",
+     "gen": 8,
+     "is_t": 7.88,
+     "is_avgR": 1.428,
+     "ho_t": 1.6,
+     "ho_avgR": 0.662,
+     "id": "trend-f27-s47-k2.2-R1.4-H20-rg57"
+    },
+    {
+     "island": "trend",
+     "gen": 9,
+     "is_t": 7.88,
+     "is_avgR": 1.428,
+     "ho_t": 1.6,
+     "ho_avgR": 0.662,
+     "id": "trend-f27-s47-k2.2-R1.4-H20-rg57"
+    },
+    {
+     "island": "trend",
+     "gen": 10,
+     "is_t": 7.88,
+     "is_avgR": 1.428,
+     "ho_t": 1.6,
+     "ho_avgR": 0.662,
+     "id": "trend-f27-s47-k2.2-R1.4-H20-rg57"
+    },
+    {
+     "island": "trend",
+     "gen": 11,
+     "is_t": 7.88,
+     "is_avgR": 1.428,
+     "ho_t": 1.6,
+     "ho_avgR": 0.662,
+     "id": "trend-f27-s47-k2.2-R1.4-H20-rg57"
+    },
+    {
+     "island": "trend",
+     "gen": 12,
+     "is_t": 7.88,
+     "is_avgR": 1.428,
+     "ho_t": 1.6,
+     "ho_avgR": 0.662,
+     "id": "trend-f27-s47-k2.2-R1.4-H20-rg57"
+    },
+    {
+     "island": "bollinger",
+     "gen": 1,
+     "is_t": 3.0,
+     "is_avgR": 1.11,
+     "ho_t": 0.84,
+     "ho_avgR": 0.395,
+     "id": "bollinger-b38-2.1sd-k0.9-R3.9-H9"
+    },
+    {
+     "island": "bollinger",
+     "gen": 2,
+     "is_t": 3.0,
+     "is_avgR": 1.11,
+     "ho_t": 0.84,
+     "ho_avgR": 0.395,
+     "id": "bollinger-b38-2.1sd-k0.9-R3.9-H9"
+    },
+    {
+     "island": "bollinger",
+     "gen": 3,
+     "is_t": 3.0,
+     "is_avgR": 1.11,
+     "ho_t": 0.84,
+     "ho_avgR": 0.395,
+     "id": "bollinger-b38-2.1sd-k0.9-R3.9-H9"
+    },
+    {
+     "island": "bollinger",
+     "gen": 4,
+     "is_t": 3.0,
+     "is_avgR": 1.11,
+     "ho_t": 0.84,
+     "ho_avgR": 0.395,
+     "id": "bollinger-b38-2.1sd-k0.9-R3.9-H9"
+    },
+    {
+     "island": "bollinger",
+     "gen": 5,
+     "is_t": 3.0,
+     "is_avgR": 1.11,
+     "ho_t": 0.84,
+     "ho_avgR": 0.395,
+     "id": "bollinger-b38-2.1sd-k0.9-R3.9-H9"
+    },
+    {
+     "island": "bollinger",
+     "gen": 6,
+     "is_t": 3.0,
+     "is_avgR": 1.11,
+     "ho_t": 0.84,
+     "ho_avgR": 0.395,
+     "id": "bollinger-b38-2.1sd-k0.9-R3.9-H9"
+    },
+    {
+     "island": "bollinger",
+     "gen": 7,
+     "is_t": 3.0,
+     "is_avgR": 1.11,
+     "ho_t": 0.84,
+     "ho_avgR": 0.395,
+     "id": "bollinger-b38-2.1sd-k0.9-R3.9-H9"
+    },
+    {
+     "island": "bollinger",
+     "gen": 8,
+     "is_t": 3.0,
+     "is_avgR": 1.11,
+     "ho_t": 0.84,
+     "ho_avgR": 0.395,
+     "id": "bollinger-b38-2.1sd-k0.9-R3.9-H9"
+    },
+    {
+     "island": "bollinger",
+     "gen": 9,
+     "is_t": 3.01,
+     "is_avgR": 1.12,
+     "ho_t": 0.85,
+     "ho_avgR": 0.401,
+     "id": "bollinger-b38-2.1sd-k0.9-R4.0-H9"
+    },
+    {
+     "island": "bollinger",
+     "gen": 10,
+     "is_t": 3.01,
+     "is_avgR": 1.12,
+     "ho_t": 0.85,
+     "ho_avgR": 0.401,
+     "id": "bollinger-b38-2.1sd-k0.9-R4.0-H9"
+    },
+    {
+     "island": "bollinger",
+     "gen": 11,
+     "is_t": 3.01,
+     "is_avgR": 1.12,
+     "ho_t": 0.85,
+     "ho_avgR": 0.401,
+     "id": "bollinger-b38-2.1sd-k0.9-R4.0-H9"
+    },
+    {
+     "island": "bollinger",
+     "gen": 12,
+     "is_t": 3.01,
+     "is_avgR": 1.12,
+     "ho_t": 0.85,
+     "ho_avgR": 0.401,
+     "id": "bollinger-b38-2.1sd-k0.9-R4.0-H9"
+    },
+    {
+     "island": "macd",
+     "gen": 1,
+     "is_t": 2.61,
+     "is_avgR": 0.564,
+     "ho_t": 0.68,
+     "ho_avgR": 0.211,
+     "id": "macd-f7-s53-k1.0-R1.7-H13-rg89"
+    },
+    {
+     "island": "macd",
+     "gen": 2,
+     "is_t": 2.61,
+     "is_avgR": 0.564,
+     "ho_t": 0.68,
+     "ho_avgR": 0.211,
+     "id": "macd-f7-s53-k1.0-R1.7-H13-rg89"
+    },
+    {
+     "island": "macd",
+     "gen": 3,
+     "is_t": 3.46,
+     "is_avgR": 0.382,
+     "ho_t": -0.73,
+     "ho_avgR": -0.111,
+     "id": "macd-f5-s72-k2.8-R1.5-H9-rg89"
+    },
+    {
+     "island": "macd",
+     "gen": 4,
+     "is_t": 4.7,
+     "is_avgR": 0.317,
+     "ho_t": -1.42,
+     "ho_avgR": -0.211,
+     "id": "macd-f5-s53-k2.8-R0.5-H11-rg89"
+    },
+    {
+     "island": "macd",
+     "gen": 5,
+     "is_t": 4.7,
+     "is_avgR": 0.317,
+     "ho_t": -1.42,
+     "ho_avgR": -0.211,
+     "id": "macd-f5-s53-k2.8-R0.5-H11-rg89"
+    },
+    {
+     "island": "macd",
+     "gen": 6,
+     "is_t": 4.77,
+     "is_avgR": 0.322,
+     "ho_t": -1.6,
+     "ho_avgR": -0.219,
+     "id": "macd-f5-s53-k2.8-R0.5-H8-rg93"
+    },
+    {
+     "island": "macd",
+     "gen": 7,
+     "is_t": 4.78,
+     "is_avgR": 0.318,
+     "ho_t": -0.93,
+     "ho_avgR": -0.15,
+     "id": "macd-f5-s53-k2.1-R0.5-H11-rg93"
+    },
+    {
+     "island": "macd",
+     "gen": 8,
+     "is_t": 4.78,
+     "is_avgR": 0.318,
+     "ho_t": -0.93,
+     "ho_avgR": -0.15,
+     "id": "macd-f5-s53-k2.1-R0.5-H11-rg93"
+    },
+    {
+     "island": "macd",
+     "gen": 9,
+     "is_t": 4.94,
+     "is_avgR": 0.33,
+     "ho_t": -1.15,
+     "ho_avgR": -0.182,
+     "id": "macd-f5-s53-k2.1-R0.5-H11-rg98"
+    },
+    {
+     "island": "macd",
+     "gen": 10,
+     "is_t": 5.54,
+     "is_avgR": 0.38,
+     "ho_t": -0.24,
+     "ho_avgR": -0.038,
+     "id": "macd-f5-s58-k2.1-R0.6-H8-rg98"
+    },
+    {
+     "island": "macd",
+     "gen": 11,
+     "is_t": 5.54,
+     "is_avgR": 0.38,
+     "ho_t": -0.24,
+     "ho_avgR": -0.038,
+     "id": "macd-f5-s58-k2.1-R0.6-H8-rg98"
+    },
+    {
+     "island": "macd",
+     "gen": 12,
+     "is_t": 5.66,
+     "is_avgR": 0.373,
+     "ho_t": -0.37,
+     "ho_avgR": -0.054,
+     "id": "macd-f5-s58-k2.0-R0.6-H8-rg84"
+    },
+    {
+     "island": "roc",
+     "gen": 1,
+     "is_t": 2.47,
+     "is_avgR": 0.193,
+     "ho_t": -1.57,
+     "ho_avgR": -0.165,
+     "id": "roc-r57-3pct-k2.9-R1.6-H8"
+    },
+    {
+     "island": "roc",
+     "gen": 2,
+     "is_t": 3.23,
+     "is_avgR": 0.58,
+     "ho_t": -0.23,
+     "ho_avgR": -0.052,
+     "id": "roc-r27-5pct-k3.0-R2.4-H18-rg141"
+    },
+    {
+     "island": "roc",
+     "gen": 3,
+     "is_t": 3.23,
+     "is_avgR": 0.58,
+     "ho_t": -0.23,
+     "ho_avgR": -0.052,
+     "id": "roc-r27-5pct-k3.0-R2.4-H18-rg141"
+    },
+    {
+     "island": "roc",
+     "gen": 4,
+     "is_t": 4.18,
+     "is_avgR": 0.751,
+     "ho_t": -0.84,
+     "ho_avgR": -0.197,
+     "id": "roc-r36-6pct-k2.8-R2.5-H20-rg70"
+    },
+    {
+     "island": "roc",
+     "gen": 5,
+     "is_t": 4.18,
+     "is_avgR": 0.751,
+     "ho_t": -0.84,
+     "ho_avgR": -0.197,
+     "id": "roc-r36-6pct-k2.8-R2.5-H20-rg70"
+    },
+    {
+     "island": "roc",
+     "gen": 6,
+     "is_t": 4.87,
+     "is_avgR": 0.742,
+     "ho_t": -0.92,
+     "ho_avgR": -0.2,
+     "id": "roc-r27-5pct-k3.0-R2.1-H20-rg83"
+    },
+    {
+     "island": "roc",
+     "gen": 7,
+     "is_t": 4.87,
+     "is_avgR": 0.742,
+     "ho_t": -0.92,
+     "ho_avgR": -0.2,
+     "id": "roc-r27-5pct-k3.0-R2.1-H20-rg83"
+    },
+    {
+     "island": "roc",
+     "gen": 8,
+     "is_t": 4.87,
+     "is_avgR": 0.742,
+     "ho_t": -0.92,
+     "ho_avgR": -0.2,
+     "id": "roc-r27-5pct-k3.0-R2.1-H20-rg83"
+    },
+    {
+     "island": "roc",
+     "gen": 9,
+     "is_t": 4.87,
+     "is_avgR": 0.742,
+     "ho_t": -0.92,
+     "ho_avgR": -0.2,
+     "id": "roc-r27-5pct-k3.0-R2.1-H20-rg83"
+    },
+    {
+     "island": "roc",
+     "gen": 10,
+     "is_t": 5.09,
+     "is_avgR": 0.749,
+     "ho_t": -0.88,
+     "ho_avgR": -0.188,
+     "id": "roc-r27-5pct-k3.0-R2.0-H20-rg49"
+    },
+    {
+     "island": "roc",
+     "gen": 11,
+     "is_t": 5.09,
+     "is_avgR": 0.749,
+     "ho_t": -0.88,
+     "ho_avgR": -0.188,
+     "id": "roc-r27-5pct-k3.0-R2.0-H20-rg49"
+    },
+    {
+     "island": "roc",
+     "gen": 12,
+     "is_t": 5.22,
+     "is_avgR": 0.766,
+     "ho_t": -0.94,
+     "ho_avgR": -0.208,
+     "id": "roc-r27-5pct-k3.0-R2.1-H20"
+    },
+    {
+     "island": "nr",
+     "gen": 1,
+     "is_t": 1.69,
+     "is_avgR": 0.278,
+     "ho_t": -0.28,
+     "ho_avgR": -0.082,
+     "id": "nr-nr5-k2.6-R3.9-H19-rg47"
+    },
+    {
+     "island": "nr",
+     "gen": 2,
+     "is_t": 2.09,
+     "is_avgR": 0.362,
+     "ho_t": -0.38,
+     "ho_avgR": -0.102,
+     "id": "nr-nr5-k2.5-R3.0-H19-rg47"
+    },
+    {
+     "island": "nr",
+     "gen": 3,
+     "is_t": 2.18,
+     "is_avgR": 0.375,
+     "ho_t": -0.68,
+     "ho_avgR": -0.142,
+     "id": "nr-nr4-k2.5-R3.0-H19-rg64"
+    },
+    {
+     "island": "nr",
+     "gen": 4,
+     "is_t": 2.86,
+     "is_avgR": 0.512,
+     "ho_t": 0.24,
+     "ho_avgR": 0.077,
+     "id": "nr-nr6-k2.5-R3.4-H19-rg38"
+    },
+    {
+     "island": "nr",
+     "gen": 5,
+     "is_t": 2.86,
+     "is_avgR": 0.512,
+     "ho_t": 0.24,
+     "ho_avgR": 0.077,
+     "id": "nr-nr6-k2.5-R3.4-H19-rg38"
+    },
+    {
+     "island": "nr",
+     "gen": 6,
+     "is_t": 2.91,
+     "is_avgR": 0.526,
+     "ho_t": 0.24,
+     "ho_avgR": 0.077,
+     "id": "nr-nr6-k2.5-R3.4-H19-rg36"
+    },
+    {
+     "island": "nr",
+     "gen": 7,
+     "is_t": 2.91,
+     "is_avgR": 0.526,
+     "ho_t": 0.24,
+     "ho_avgR": 0.077,
+     "id": "nr-nr6-k2.5-R3.4-H19-rg36"
+    },
+    {
+     "island": "nr",
+     "gen": 8,
+     "is_t": 3.14,
+     "is_avgR": 0.586,
+     "ho_t": 0.36,
+     "ho_avgR": 0.113,
+     "id": "nr-nr6-k2.5-R3.4-H18-rg36"
+    },
+    {
+     "island": "nr",
+     "gen": 9,
+     "is_t": 3.14,
+     "is_avgR": 0.586,
+     "ho_t": 0.36,
+     "ho_avgR": 0.113,
+     "id": "nr-nr6-k2.5-R3.4-H18-rg36"
+    },
+    {
+     "island": "nr",
+     "gen": 10,
+     "is_t": 3.14,
+     "is_avgR": 0.586,
+     "ho_t": 0.36,
+     "ho_avgR": 0.113,
+     "id": "nr-nr6-k2.5-R3.4-H18-rg36"
+    },
+    {
+     "island": "nr",
+     "gen": 11,
+     "is_t": 3.18,
+     "is_avgR": 0.582,
+     "ho_t": 0.33,
+     "ho_avgR": 0.1,
+     "id": "nr-nr6-k2.5-R3.1-H18-rg36"
+    },
+    {
+     "island": "nr",
+     "gen": 12,
+     "is_t": 3.18,
+     "is_avgR": 0.582,
+     "ho_t": 0.33,
+     "ho_avgR": 0.1,
+     "id": "nr-nr6-k2.5-R3.1-H18-rg36"
+    }
+   ],
+   "added": [
+    "breakout-n27-k1.8-R3.2-H18",
+    "breakout-n27-k1.8-R3.0-H18",
+    "breakout-n37-k1.8-R3.0-H18",
+    "pullback-s56-rsi33-k3.0-R1.1-H19-rg30",
+    "pullback-s56-rsi34-k3.0-R1.1-H18-rg30",
+    "pullback-s81-rsi34-k3.0-R1.1-H19-rg30",
+    "trend-f27-s47-k2.1-R1.4-H20-rg57",
+    "trend-f27-s47-k2.1-R1.4-H20",
+    "bollinger-b38-2.1sd-k0.9-R4.0-H9",
+    "bollinger-b38-2.1sd-k0.9-R3.4-H9",
+    "bollinger-b37-2.1sd-k0.9-R3.8-H10",
+    "macd-f5-s58-k2.0-R0.6-H8-rg84",
+    "macd-f5-s58-k2.1-R0.6-H8-rg98",
+    "macd-f5-s53-k2.4-R0.5-H10-rg98",
+    "roc-r27-5pct-k3.0-R2.1-H20",
+    "roc-r27-5pct-k3.0-R2.0-H20",
+    "roc-r27-5pct-k3.0-R2.0-H20-rg49",
+    "nr-nr6-k2.5-R3.1-H18-rg36",
+    "nr-nr6-k2.5-R3.4-H18-rg36",
+    "nr-nr6-k2.5-R3.0-H18-rg36"
+   ],
+   "decision": "คงแชมป์เดิม"
   }
  ],
- "n_tested_total": 17322
+ "n_tested_total": 18792
 }
